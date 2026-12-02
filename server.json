@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.stackscan/mcp-server",
-  "description": "Look up the technology stack behind any domain, and the company running it.",
+  "description": "What any website is built with and who runs it. Hosted with email sign-in, or local with an API key.",
   "repository": {
     "url": "https://github.com/stackscan/stackscan-mcp",
     "source": "github"
   },
-  "version": "0.4.0",
+  "version": "0.4.1",
   "websiteUrl": "https://www.stackscan.com/mcp",
   "packages": [
     {
@@ -34,6 +34,12 @@
           "isRequired": false
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.stackscan.com/mcp"
     }
   ]
 }
