@@ -1,5 +1,7 @@
 # StackScan MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stackscan-stackscan-mcp-65a31635/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stackscan-stackscan-mcp-65a31635)
+
 Ask your assistant what a website runs, and who is behind it.
 
 A [Model Context Protocol](https://modelcontextprotocol.io) server for the
